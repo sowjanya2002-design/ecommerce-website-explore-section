@@ -1,0 +1,46 @@
+.explore-section {
+    background-color: #f5f7fa;
+}
+
+.explore-heading {
+    font-family: "Roboto";
+    color: #183b56;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.explore-card {
+    background-color: white;
+    border-radius: 8px;
+}
+
+.explore-card-image-container {
+    padding: 10px;
+}
+
+.explore-image-size {
+    border-radius: 20px;
+    width: 100%;
+}
+
+.explore-card-title {
+    font-family: "Roboto";
+    color: #183b56;
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+.explore-gadget-title {
+    color: black;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.explore-item-link {
+    font-family: "Roboto";
+    color: #ff9f00;
+    font-size: 18px;
+
+}
